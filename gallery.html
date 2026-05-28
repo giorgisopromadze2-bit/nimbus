@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nimbus</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">N</div>
+            <span class="logo-text">Nimbus</span>
+        </a>
+        <nav>
+            <a href="index.html" >Home</a>
+            <a href="about.html" >About</a>
+            <a href="services.html"  >Services</a>
+            <a href="gallery.html" class="active" >Gallery</a>
+            <a href="contact.html" >Contact</a>
+        </nav>
+        <button class="start-btn" onclick="window.location.href='contact.html'" >Get started</button>
+        <button class="burger" id="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+    <main>
+        <section class="about-hero-section">
+            <div class="about-hero-content">
+                <div class="section-label">GALLERY</div>
+                <h1 class="hero-title">
+                    Selected <span class="accent-blue">work &</span>
+                    <br>
+                    <span class="accent-blue">explorations</span>
+                    <span class="accent">.</span>
+                </h1>
+                <p class="hero-desc">
+                    A small slice of our visual practice — product shots, brand work, and experiments.
+                </p>
+            </div>
+        </section>
+        <section class="gallery-section">
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal(0)">
+                    <img src="img/g1.jpg" alt="Glass Form Study">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">3D</span>
+                        <span class="gallery-name">Glass · Form study</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal(1)">
+                    <img src="img/g2.jpg" alt="Workspace">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">BRAND</span>
+                        <span class="gallery-name">Workspace · Identity</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal(2)">
+                    <img src="img/g3.jpg" alt="Purple Sphere">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">ART</span>
+                        <span class="gallery-name">Orb · Color study</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal(3)">
+                    <img src="img/g4.jpg" alt="White Interior">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">PHOTO</span>
+                        <span class="gallery-name">Light · Architecture</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal(4)">
+                    <img src="img/g5.jpg" alt="Dark Fabric">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">TEXTURE</span>
+                        <span class="gallery-name">Silk · Texture</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal(5)">
+                    <img src="img/g6.jpg" alt="Gradient Blob">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">3D</span>
+                        <span class="gallery-name">Bloom · Gradient</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-modal" id="galleryModal" onclick="closeModal(event)">
+                <button class="modal-close" onclick="closeModalBtn()">✕</button>
+                <div class="modal-content">
+                    <img src="" alt="" id="modalImg">
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">N</div>
+                        <span class="logo-text">Nimbus</span>
+                    </a>
+                    <p class="footer-desc">Premium digital products for ambitious teams. Built with craft, shipped with care.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Company</h4>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Contact</h4>
+                    <a href="mailto:hello@nimbus.studio">hello@nimbus.studio</a>
+                    <a href="tel: ###">+1 (415) 555-0142</a>
+                    <span>San Francisco, CA</span>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Stay in touch</h4>
+                    <p class='footer-newsletter-desc'>Get occasional product updates. No spam.</p>
+                    <button class="footer-subscribe-btn" onclick="window.location.href='contact.html'" >Subscribe →</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Nimbus. All rights reserved.</span>
+            </div>
+        </footer>
+    </main>
+    <script src="gallery.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

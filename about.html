@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimbus</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">N</div>
+            <span class="logo-text">Nimbus</span>
+        </a>
+        <nav>
+            <a href="index.html" >Home</a>
+            <a href="about.html" class="active" >About</a>
+            <a href="services.html" >Services</a>
+            <a href="gallery.html" >Gallery</a>
+            <a href="contact.html" >Contact</a>
+        </nav>
+        <button class="start-btn" onclick="window.location.href='contact.html'">Get started</button>
+        <button class="burger" id="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+    <main>
+        <section class="about-hero-section">
+            <div class="about-hero-content">
+                <div class="section-label">ABOUT</div>
+                <h1 class="hero-title">
+                    A small studio with a
+                    <span class="accent-blue">big <br> appetite</span>
+                    <span class="accent">for craft.</span>
+                </h1>
+                <p class="hero-desc">
+                    Founded in 2019, Nimbus partners with founders and product teams 
+                    to design and build digital products that feel inevitable. We're 
+                    senior, end-to-end, and obsessively focused on quality.
+                </p>
+            </div>
+        </section>
+        <section class="about-story-section">
+            <div class="about-story-left">
+                <h2 class="about-story-title">Our story</h2>
+                <p class="about-story-desc">
+                    We started Nimbus to do the kind of work we always wanted to do —
+                    calm, considered, and ambitious. Today we work with venture-backed
+                    startups and established brands alike, shipping products used by millions.
+                </p>
+                <p class="about-story-desc">
+                    We believe the best products come from small, senior teams that own the
+                    outcome. No layers, no handoffs — just craft.
+                </p>
+            </div>
+            <div class="about-values-grid">
+                <div class="value-card">
+                    <h3 class="value-title">Craft</h3>
+                    <p class="value-desc">Every pixel and every line of code is intentional.</p>
+                </div>
+                <div class="value-card">
+                    <h3 class="value-title">Clarity</h3>
+                    <p class="value-desc">Honest communication and predictable delivery.</p>
+                </div>
+                <div class="value-card">
+                    <h3 class="value-title">Curiosity</h3>
+                    <p class="value-desc">We love new problems and bring fresh thinking.</p>
+                </div>
+                <div class="value-card">
+                    <h3 class="value-title">Care</h3>
+                    <p class="value-desc">We treat your product like it's our own.</p>
+                </div>
+            </div>
+        </section>
+        <section class="quote-section">
+            <div class="quote-card">
+                <p class="quote-text">
+                    "Working with Nimbus felt like adding a senior product
+                    team overnight. They shipped fast, designed beautifully,
+                    and made every meeting count."
+                </p>
+                <span class="quote-author">— Avery Chen, Head of Product at Lumen</span>
+            </div>
+        </section>
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">N</div>
+                        <span class="logo-text">Nimbus</span>
+                    </a>
+                    <p class="footer-desc">Premium digital products for ambitious teams. Built with craft, shipped with care.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Company</h4>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Contact</h4>
+                    <a href="mailto:hello@nimbus.studio">hello@nimbus.studio</a>
+                    <a href="tel: ###">+1 (415) 555-0142</a>
+                    <span>San Francisco, CA</span>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Stay in touch</h4>
+                    <p class='footer-newsletter-desc'>Get occasional product updates. No spam.</p>
+                    <button class="footer-subscribe-btn" onclick="window.location.href='contact.html'">Subscribe →</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Nimbus. All rights reserved.</span>
+            </div>
+        </footer>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
